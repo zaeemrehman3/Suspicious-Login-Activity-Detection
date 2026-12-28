@@ -1,0 +1,10 @@
+method,feature,mean,std,min,max
+z-score,prior_logins,0.0,1.0,-1.042,4.164
+z-score,hours_since_last_login,0.0,1.0,-0.928,2.095
+z-score,hour_diff,0.0,1.0,-0.957,2.387
+min-max,prior_logins,0.2,0.192,0.0,1.0
+min-max,hours_since_last_login,0.307,0.331,0.0,1.0
+min-max,hour_diff,0.286,0.299,0.0,1.0
+decimal scaling,prior_logins,0.126,0.121,0.0,0.632
+decimal scaling,hours_since_last_login,0.305,0.329,0.0,0.995
+decimal scaling,hour_diff,0.073,0.077,0.0,0.256

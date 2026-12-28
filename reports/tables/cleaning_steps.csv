@@ -1,0 +1,12 @@
+Cleaning step,Rows remaining,Rows removed
+Raw data loaded,2184272,0
+Login portal events only,152971,2031301
+Scheduler (system) events removed,104235,48736
+Raw data loaded,2184272,-2080037
+Raw data loaded,2184272,0
+Login portal events only,152971,2031301
+Scheduler (system) events removed,104235,48736
+Invalid timestamps removed,104235,0
+Duplicates removed,104223,12
+Rows without actor/timestamp/action removed,104223,0
+Final clean dataset,104223,0

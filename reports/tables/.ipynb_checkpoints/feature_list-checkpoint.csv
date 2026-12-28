@@ -1,0 +1,35 @@
+feature,description
+is_mobile,1 if a mobile device
+prior_logins,number of the user's earlier logins (log + z-score)
+is_first_login,1 if the user has no earlier logins
+new_country,1 if this country is new for the user
+new_city,1 if this city is new for the user
+new_ip,1 if this IP address is new for the user
+new_os,1 if this operating system is new for the user
+new_browser,1 if this browser is new for the user
+hours_since_last_login,time since the user's previous login (log + z-score)
+hour,hour of the login (0-23)
+day_of_week,day of the week (0 = Monday)
+is_weekend,1 if Saturday or Sunday
+hour_diff,difference from the user's usual login hour (z-score)
+failed_limit_24h,1 if the user hit the failed-password limit in the previous 24 h
+password_reset_24h,1 if a password reset happened in the previous 24 h
+is_mobile_missing,1 if device type was not recorded
+os_Android,one-hot: operating system = Android
+os_ChromeOS,one-hot: operating system = ChromeOS
+os_Linux,one-hot: operating system = Linux
+os_MacOS,one-hot: operating system = MacOS
+os_Windows,one-hot: operating system = Windows
+os_iOS,one-hot: operating system = iOS
+browser_Chrome,one-hot: browser = Chrome
+browser_ChromeiOS,one-hot: browser = ChromeiOS
+browser_Firefox,one-hot: browser = Firefox
+browser_MSEdge,one-hot: browser = MSEdge
+browser_Microsoft Internet Explorer,one-hot: browser = Microsoft Internet Explorer
+browser_Opera,one-hot: browser = Opera
+browser_Safari,one-hot: browser = Safari
+browser_unknown,one-hot: browser = unknown
+tod_night,one-hot: time of day = night
+tod_morning,one-hot: time of day = morning
+tod_afternoon,one-hot: time of day = afternoon
+tod_evening,one-hot: time of day = evening
